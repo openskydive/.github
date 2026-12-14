@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/openskydive/skydive/main/assets/logo.svg" width="96" alt="OpenSkydive logo">
+
 # OpenSkydive
 
 Building an **open-source, local-first alternative to voice-driven computer-use agents**: tell your computer what to do, and an agent on your own machine sees the screen and does it.
